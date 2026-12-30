@@ -1,0 +1,525 @@
+{
+  "users": [
+    {
+      "id": "1788430141621",
+      "username": "superadmin",
+      "passwordHash": "$2b$10$DwvlCHTJgWvxglFmywqlle9y/CWwmYHImRO9/MWhvXuxuEldO0Kbm",
+      "role": "superadmin",
+      "createdAt": "2026-09-03T10:09:01.621Z"
+    }
+  ],
+  "familyTree": {
+    "name": "OGUNDEPO",
+    "children": {
+      "Oyeniyi": {
+        "children": {
+          "Oyeniyi I": {
+            "children": {}
+          },
+          "Oyeniyi II": {
+            "children": {}
+          },
+          "Oyeniyi III": {
+            "children": {}
+          }
+        }
+      },
+      "Oyedele": {
+        "children": {
+          "Oyedele I": {
+            "children": {}
+          },
+          "Oyedele II": {
+            "children": {}
+          },
+          "Oyedele III": {
+            "children": {}
+          }
+        }
+      },
+      "Ibitoye": {
+        "children": {
+          "Olatunji": {
+            "children": {
+              "Raimi Olatunji Ibitoye": {
+                "children": {}
+              },
+              "Aisha Olatunji Ibitoye": {
+                "children": {}
+              },
+              "Amuda Olatunji Ibitoye": {
+                "children": {}
+              }
+            }
+          },
+          "Adedeji": {
+            "children": {
+              "Raufu Iyiola Adedeji Ibitoye": {
+                "children": {}
+              },
+              "Sariyu Ladoyin Adedeji Ibitoye": {
+                "children": {}
+              },
+              "Latundun Adedeji Ibitoye": {
+                "children": {}
+              },
+              "Olaniyi Yekin Adedeji Ibitoye": {
+                "children": {}
+              },
+              "Omotanbaje Adedeji Ibitoye": {
+                "children": {}
+              }
+            }
+          },
+          "Ogunyemi": {
+            "children": {
+              "Olalounpe Ogunyemi Ibitoye": {
+                "children": {}
+              },
+              "Mosunmola Ogunyemi Ibitoye": {
+                "children": {}
+              },
+              "Monilola Ogunyemi Ibitoye": {
+                "children": {}
+              },
+              "Lasisi Ogunyemi Ibitoye": {
+                "children": {}
+              },
+              "Amusa Ogunyemi Ibitoye": {
+                "children": {}
+              },
+              "Jimoh Ogunyemi Ibitoye": {
+                "children": {}
+              }
+            }
+          },
+          "Jose": {
+            "children": {}
+          },
+          "Ogunlade": {
+            "children": {}
+          },
+          "Esuola": {
+            "children": {}
+          },
+          "Oyefunke": {
+            "children": {}
+          },
+          "Taiye Labiyi": {
+            "children": {}
+          },
+          "Oyewumi": {
+            "children": {}
+          },
+          "Fakayode": {
+            "children": {}
+          },
+          "Oladiran Ibitoye": {
+            "children": {}
+          },
+          "Olabode": {
+            "children": {}
+          },
+          "Emiola": {
+            "children": {}
+          },
+          "Segilola": {
+            "children": {}
+          },
+          "Lamidi Akintayo": {
+            "children": {}
+          },
+          "Ajibola": {
+            "children": {}
+          },
+          "Mope": {
+            "children": {}
+          },
+          "Olanike": {
+            "children": {}
+          },
+          "Lahan": {
+            "children": {}
+          },
+          "Abolade": {
+            "children": {}
+          },
+          "Lawale": {
+            "children": {}
+          },
+          "Oyerin": {
+            "children": {}
+          },
+          "Bolatito": {
+            "children": {}
+          },
+          "Gbolagade": {
+            "children": {}
+          },
+          "Omobonike": {
+            "children": {}
+          }
+        }
+      },
+      "Ebeloku": {
+        "children": {
+          "Adeyemo": {
+            "children": {}
+          },
+          "Busari": {
+            "children": {}
+          },
+          "Tiamiyu": {
+            "children": {}
+          },
+          "Alfa Tijani": {
+            "children": {}
+          }
+        }
+      },
+      "Bolarinwa": {
+        "children": {
+          "Olaniyan": {
+            "children": {
+              "Bolarinwa I Child 1": {
+                "children": {}
+              },
+              "Bolarinwa I Child 2": {
+                "children": {}
+              },
+              "Bolarinwa I Child 3": {
+                "children": {}
+              }
+            }
+          },
+          "Oyewole": {
+            "children": {
+              "Bolarinwa II Child 1": {
+                "children": {}
+              },
+              "Bolarinwa II Child 2": {
+                "children": {}
+              },
+              "Bolarinwa II Child 3": {
+                "children": {}
+              }
+            }
+          },
+          "Lakin": {
+            "children": {
+              "Bolarinwa III Child 1": {
+                "children": {}
+              },
+              "Bolarinwa III Child 2": {
+                "children": {}
+              },
+              "Bolarinwa III Child 3": {
+                "children": {}
+              }
+            }
+          }
+        }
+      },
+      "Akinsanmi": {
+        "children": {
+          "Akinsanmi I": {
+            "children": {}
+          },
+          "Akinsanmi II": {
+            "children": {}
+          },
+          "Akinsanmi III": {
+            "children": {}
+          }
+        }
+      },
+      "Oderinde": {
+        "children": {
+          "Lalude": {
+            "children": {
+              "Olasupo Lalude": {
+                "children": {}
+              },
+              "Lamidi Lalude (Baba n'pota)": {
+                "children": {}
+              },
+              "Soladoye Lalude": {
+                "children": {}
+              }
+            }
+          },
+          "Oyedokun": {
+            "children": {
+              "Oladejo Oyedokun": {
+                "children": {
+                  "Muritala Bolatito Oladejo": {
+                    "children": {
+                      "Tesilimi Muritala Bolatito": {
+                        "children": {
+                          "Jamaal Tesilimi": {
+                            "children": {}
+                          },
+                          "Tasmine Tesilimi": {
+                            "children": {}
+                          }
+                        }
+                      },
+                      "suwaebat Muritala Bolatito": {
+                        "children": {
+                          "Mariam Lawal": {
+                            "children": {}
+                          },
+                          "Hassan Lawal": {
+                            "children": {}
+                          }
+                        }
+                      },
+                      "Zainab Muritala Bolatito": {
+                        "children": {
+                          "Asisat Omotosho": {
+                            "children": {}
+                          },
+                          "Ameerat Abdulsalam": {
+                            "children": {}
+                          },
+                          "Abeeblah Abdulsalam": {
+                            "children": {}
+                          }
+                        }
+                      },
+                      "Rukayat Muritala Bolatito": {
+                        "children": {
+                          "Teniola Aiyegboka": {
+                            "children": {}
+                          },
+                          "Timileyin Aiyegboka": {
+                            "children": {}
+                          },
+                          "Divine Aiyegboka": {
+                            "children": {}
+                          },
+                          "Destiny Aiyegboka": {
+                            "children": {}
+                          }
+                        }
+                      },
+                      "Rofiat Muritala Bolatito": {
+                        "children": {
+                          "Ameer Olaoye": {
+                            "children": {}
+                          },
+                          "Ganiyat Olaoye": {
+                            "children": {}
+                          },
+                          "Abdulsobur Olaoye": {
+                            "children": {}
+                          }
+                        }
+                      },
+                      "Maruff Muritala Bolatito": {
+                        "children": {
+                          "Hameedah Maruff": {
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "Musili Oladejo": {
+                    "children": {}
+                  },
+                  "Dauda Oladejo": {
+                    "children": {}
+                  },
+                  "mariliat oladejo": {
+                    "children": {}
+                  },
+                  "Kabiru oladejo": {
+                    "children": {}
+                  },
+                  "kamorudeen oladejo": {
+                    "children": {}
+                  },
+                  "sarafa oladejo": {
+                    "children": {}
+                  },
+                  "abideen oladejo": {
+                    "children": {}
+                  },
+                  "omolara oladejo": {
+                    "children": {}
+                  },
+                  "salewa oladejo": {
+                    "children": {}
+                  }
+                }
+              },
+              "Abidoye Oyedokun": {
+                "children": {
+                  "Adijat Abidoye": {
+                    "children": {}
+                  },
+                  "Akeem Abidoye": {
+                    "children": {}
+                  },
+                  "waidi abidoye": {
+                    "children": {}
+                  },
+                  "Idayat abidoye": {
+                    "children": {}
+                  },
+                  "shina abidoye": {
+                    "children": {}
+                  },
+                  "mujidat abidoye": {
+                    "children": {}
+                  },
+                  "adejoke abidoye": {
+                    "children": {}
+                  },
+                  "safurat abidoye": {
+                    "children": {}
+                  },
+                  "ganiyat abidoye": {
+                    "children": {}
+                  },
+                  "sakirat abidoye": {
+                    "children": {}
+                  },
+                  "tawa abidoye": {
+                    "children": {}
+                  }
+                }
+              },
+              "Falilat Oyedokun": {
+                "children": {}
+              }
+            }
+          },
+          "Sanusi Ogunwale": {
+            "children": {}
+          }
+        }
+      },
+      "Akinbiyi": {
+        "children": {
+          "Akinbiyi I": {
+            "children": {}
+          },
+          "Akinbiyi II": {
+            "children": {}
+          },
+          "Akinbiyi III": {
+            "children": {}
+          }
+        }
+      },
+      "Eruola": {
+        "children": {
+          "Olajide": {
+            "children": {}
+          },
+          "Oladeebo": {
+            "children": {}
+          },
+          "Olapoju": {
+            "children": {}
+          },
+          "Oladiran Eruola": {
+            "children": {}
+          },
+          "Ajibola Eruola": {
+            "children": {}
+          }
+        }
+      }
+    }
+  },
+  "gallery": [
+    {
+      "id": "ibadan-2026-pictures",
+      "type": "image",
+      "title": "Ibadan Cultural Festival 2026 Pictures",
+      "cover": "/assets/images/Palace.png",
+      "items": [
+        {
+          "title": "Ogundepo Palace",
+          "src": "/assets/images/Palace.png"
+        },
+        {
+          "title": "Mapo Hall",
+          "src": "/assets/images/Ai mapo hall.png"
+        },
+        {
+          "title": "Adele Ogundepo",
+          "src": "/assets/images/Adele.png"
+        },
+        {
+          "title": "Baale Oderinde",
+          "src": "/assets/images/Baale Oderinde.jpeg"
+        },
+        {
+          "title": "Iyalode Oderinde",
+          "src": "/assets/images/iyalode oderinde no-bg.jpeg"
+        },
+        {
+          "title": "Iyalode Ogundepo",
+          "src": "/assets/images/iyalode ogundepo white bg.png"
+        }
+      ]
+    },
+    {
+      "id": "ibadan-2026-videos",
+      "type": "video",
+      "title": "Ibadan Cultural Festival 2026 Videos",
+      "cover": "/assets/images/Ai mapo hall.png",
+      "items": [
+        {
+          "title": "Ibadan Day 2026 — Video 1",
+          "src": "/assets/videos/Ibadan day 2026_001.mp4"
+        },
+        {
+          "title": "Ibadan Day 2026 — Video 2",
+          "src": "/assets/videos/Ibadan day 2026_0012.mp4"
+        },
+        {
+          "title": "Ibadan Day 2026 — Video 3",
+          "src": "/assets/videos/Ibadan day 2026_006.mp4"
+        }
+      ]
+    }
+  ],
+  "site": {
+    "marquee": "Welcome to The Ogundepo Family Official Website — Unity • Heritage • Legacy",
+    "slides": [
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0016.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0017.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0019.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0020.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0021.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0022.jpeg"
+      },
+      {
+        "title": "Ibadan day 2026",
+        "image": "/assets/images/Ibadan day 2026_0023.jpeg"
+      }
+    ]
+  }
+}
